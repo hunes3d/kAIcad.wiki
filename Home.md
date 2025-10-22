@@ -67,4 +67,4 @@ kaicad-cli "Add an LED and current-limiting resistor to my circuit"
 
 ## License
 
-kAIcad is open source software licensed under the MIT License.
+kAIcad is open source software licensed under the AGPL-3.0 License.
